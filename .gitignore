@@ -1,0 +1,14 @@
+docs/FleetFlow_CaseStudy.docx
+docs/FleetFlow_CaseStudy.pdf
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Local secrets - never commit database credentials
+.env
+db.properties
+config.ini
